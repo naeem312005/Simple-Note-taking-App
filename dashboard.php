@@ -1,0 +1,5 @@
+<?php
+include("auth_check.php");
+header("Location: note_view.php");
+exit();
+?>
